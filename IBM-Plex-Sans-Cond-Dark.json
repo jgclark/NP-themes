@@ -44,8 +44,9 @@
     "link",
     "hashtag",
     "attag",
-    "schedule-to-date-link",
     "done-date",
+    "due-date",
+    "schedule-to-date-link",
     "schedule-from-date-link",
     "title1",
     "title2",
@@ -389,11 +390,12 @@
       "isHiddenWithoutCursor": true,
       "isRevealOnCursorRange": true
     },
-    "deadline": {
-      "regex": "\\h(!\\d{4}-\\d{2}-\\d{2})\\b",
+    "due-date": {
+      "regex": "\\h(!>?\\d{4}-\\d{2}-\\d{2})\\b",
       "matchPosition": 1,
-      "font": "IBMPlexSansCond-SemiBold",
-      "color": "#C53119"
+      "color": "#C53119",
+      "underlineStyle": 1,
+      "underlineColor": "#A53119"
     },
     "working-on": {
       "backgroundColor": "#66006600",
@@ -433,6 +435,7 @@
         "font": "Menlo-Regular",
         "paragraphSpacingBefore": 0,
         "paragraphSpacing": 0,
+        "backgroundColor": "#322",
         "size": 14
       },
       "corner-radius": 7,

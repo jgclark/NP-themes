@@ -16,7 +16,7 @@
     "timeBlockColor": "#E9C062",
     "shouldOverwriteFont": false
   },
-  "__orderedStyles": [
+  "orderedStyles": [
     "title-mark1",
     "title-mark2",
     "title-mark3",
@@ -206,7 +206,6 @@
       "paragraphSpacing": 4
     },
     "special-char": {
-      "__font": "Menlo-Regular",
       "font": "IBMPlexSans-Regular"
     },
     "quote-mark": {
@@ -433,6 +432,7 @@
         "font": "Menlo-Regular",
         "paragraphSpacingBefore": 0,
         "paragraphSpacing": 0,
+        "backgroundColor": "#322",
         "size": 14
       },
       "corner-radius": 7,

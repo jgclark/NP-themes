@@ -16,7 +16,7 @@
     "timeBlockColor": "#E9C062",
     "shouldOverwriteFont": false
   },
-  "__orderedStyles": [
+  "orderedStyles": [
     "title-mark1",
     "title-mark2",
     "title-mark3",
@@ -44,8 +44,9 @@
     "link",
     "hashtag",
     "attag",
-    "schedule-to-date-link",
     "done-date",
+    "due-date",
+    "schedule-to-date-link",
     "schedule-from-date-link",
     "title1",
     "title2",
@@ -206,7 +207,6 @@
       "paragraphSpacing": 4
     },
     "special-char": {
-      "__font": "Menlo-Regular",
       "font": "IBMPlexSansCond-Regular"
     },
     "quote-mark": {
@@ -235,7 +235,7 @@
       "color": "#E36868"
     },
     "schedule-to-date-link": {
-      "color": "#E8AE9B"
+      "color": "#D89E8B"
     },
     "done-date": {
       "color": "#AAA",
@@ -412,11 +412,12 @@
       "isHiddenWithoutCursor": true,
       "isRevealOnCursorRange": true
     },
-    "deadline": {
-      "regex": "\\h(!\\d{4}-\\d{2}-\\d{2})\\b",
+    "due-date": {
+      "regex": "\\h(!>?\\d{4}-\\d{2}-\\d{2})\\b",
       "matchPosition": 1,
-      "font": "IBMPlexSansCond-SemiBold",
-      "color": "#C53119"
+      "color": "#C53119",
+      "underlineStyle": 1,
+      "underlineColor": "#A53119"
     },
     "working-on": {
       "backgroundColor": "#22006600",

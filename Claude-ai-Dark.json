@@ -111,6 +111,15 @@
     "boldItalic-right-mark": {
       "color": "#45E8DFD6"
     },
+    "code-fence": {
+      "theme": "atom-one-dark",
+      "corner-radius": 6,
+      "body": {
+        "font": "Menlo-Regular",
+        "size": 15,
+        "backgroundColor": "#2A2320"
+      }
+    },
     "code": {
       "font": "Menlo-Regular",
       "color": "#E88B5C",
@@ -150,8 +159,7 @@
       "color": "#E88B5C",
       "headIndent": 36,
       "lineSpacing": 0.9,
-      "paragraphSpacing": 4,
-      "size": 16
+      "paragraphSpacing": 4
     },
     "checked-todo-characters": {
       "font": "noteplanstate",
